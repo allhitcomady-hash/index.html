@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Invitation 💍</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            text-align: center;
+
+            /* Background Image */
+            background: url('bg.jpg') no-repeat center center/cover;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            width: 350px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #ffd700;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            background: gold;
+            color: black;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+    <div class="card">
+        <h1>💍 SADI ME JARUR AYE</h1>
+
+        <h2>SEVALAL ❤️ SALONI</h2>
+
+        <p>APP SABHI JARUR AYE !</p>
+
+        <p>📅 21 April 2026</p>
+        <p>⏰ 7:00 PM <P> BARAT JANA HAI HURUMGADA </p>
+        <p>LOCATION
+      <P>Vill Merudaru Po arjuwa Ps petarwar
+        <n> Dis Bokaro</n>
+        </p>
+
+        <button class="btn" onclick="alert('We are waiting for you ❤️')">
+            HAM AYENGE 
+        </button>
+    </div>
+</div>
+
+</body>
+</html>
